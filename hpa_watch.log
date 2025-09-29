@@ -1,0 +1,19 @@
+NAME          REFERENCE                   TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%   2         10        2          59m
+app-php-hpa   Deployment/app-php-deploy   cpu: 65%/60%   2         10        2          60m
+app-php-hpa   Deployment/app-php-deploy   cpu: 125%/60%   2         10        2          61m
+app-php-hpa   Deployment/app-php-deploy   cpu: 125%/60%   2         10        4          61m
+app-php-hpa   Deployment/app-php-deploy   cpu: 125%/60%   2         10        5          61m
+app-php-hpa   Deployment/app-php-deploy   cpu: 26%/60%    2         10        5          63m
+app-php-hpa   Deployment/app-php-deploy   cpu: 1%/60%     2         10        5          64m
+app-php-hpa   Deployment/app-php-deploy   cpu: 1%/60%     2         10        5          65m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        5          66m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        5          68m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        3          68m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        3          69m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        2          69m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        2          71m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        2          140m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        2          140m
+-php-hpa   Deployment/app-php-deploy   cpu: 1%/60%     2         10        5          65m
+app-php-hpa   Deployment/app-php-deploy   cpu: 0%/60%     2         10        5          66m
